@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Cart</title>
+    <link rel="stylesheet" href="/dist/output.css">
+</head>
+<body class="bg-gray-50 min-h-screen">
+<header class="bg-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center py-4">
+            <img src="./assets/HRLogo.png" alt="Logo" class="w-auto h-8">
+            <nav class="flex space-x-6 items-center">
+                <a href="/" class="text-blue-600 border-b-2 border-blue-600 pb-1">Products</a>
+                <a href="/cart" class="text-gray-600 hover:text-blue-600 transition-colors">
+                    Cart (<span id="cart-count" class="">0</span>)
+                </a>
+            </nav>
+        </div>
+    </div>
+</header>
+
+<main class="flex-1">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <section class="text-center mb-12">
+            <h2 class="text-4xl  text-gray-900 mb-4">Welcome to TechStore</h2>
+            <p class="text-xl text-gray-600">Discover the latest in technology and electronics</p>
+        </section>
+
+        <section>
+            <h3 class="text-2xl  text-gray-900 mb-8">Our Products</h3>
+            <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <!-- Products will be loaded here -->
+            </div>
+        </section>
+    </div>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

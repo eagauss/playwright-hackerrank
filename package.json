@@ -1,0 +1,39 @@
+{
+  "name": "e-commerce-cart",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "prestart": "npm install && npm run build:css",
+    "pretest": "npm install",
+    "start": "node server.js",
+    "build:css": "tailwindcss -i ./src/app.css -o ./dist/output.css",
+    "test": "cross-env mocha --reporter mocha-multi-reporters --reporter-options configFile=config.json",
+    "test:playwright": "npx playwright test --ui"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "1.55.0",
+    "@types/node": "^24.7.0",
+    "chai": "^6.0.1",
+    "mocha": "^11.7.2",
+    "mocha-junit-reporter": "^2.2.1",
+    "puppeteer": "^24.18.0",
+    "sinon": "^21.0.0",
+    "start-server-and-test": "^2.0.13",
+    "supertest": "^7.1.4",
+    "tailwindcss": "^4.1.13"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.13",
+    "cross-env": "^10.0.0",
+    "express": "^5.1.0",
+    "mocha-multi-reporters": "^1.5.1",
+    "node-fetch": "^2.7.0",
+    "sequelize": "^6.37.7",
+    "sqlite3": "^5.1.7"
+  }
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - TechStore</title>
+    <link rel="stylesheet" href="/dist/output.css">
+</head>
+<body class="bg-gray-50 min-h-screen">
+<header class="bg-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center py-4">
+            <img src="./assets/HRLogo.png" alt="Logo" class="w-auto h-8">
+            <nav class="flex space-x-6 items-center">
+                <a href="/" class="text-gray-600 hover:text-blue-600 transition-colors">Products</a>
+                <a href="/cart" class="text-blue-600 border-b-2 border-blue-600 pb-1">
+                    Cart (<span id="cart-count" class="">0</span>)
+                </a>
+            </nav>
+        </div>
+    </div>
+</header>
+
+<main class="flex-1">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <section>
+            <h2 class="text-3xl  text-gray-900 mb-8">Shopping Cart</h2>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <div class="lg:col-span-2">
+                    <div id="cart-content" class="space-y-4">
+                        <!-- Cart items will be loaded here -->
+                    </div>
+                </div>
+
+                <div class="lg:col-span-1">
+                    <div id="cart-summary" class="bg-white rounded-lg shadow-md p-6">
+                        <h3 class="text-lg  text-gray-900 mb-4">Order Summary</h3>
+
+                        <div class="space-y-2">
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">Subtotal:</span>
+                                <span id="subtotal" class="">$0.00</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">Tax (8%):</span>
+                                <span id="tax">$0.00</span>
+                            </div>
+                            <hr class="my-4">
+                            <div class="flex justify-between text-lg">
+                                <span>Total:</span>
+                                <span id="total">$0.00</span>
+                            </div>
+                        </div>
+
+                        <button id="checkout-btn" class="w-full mt-6 bg-blue-600 text-white py-3 px-4 rounded-lg hover:bg-blue-700 transition-colors disabled:bg-gray-300 disabled:cursor-not-allowed" disabled>
+                            Proceed to Checkout
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
